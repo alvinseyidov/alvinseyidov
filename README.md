@@ -1,16 +1,24 @@
-## Hi there 👋
+## 👋 Hi, I’m Elvin
 
-<!--
-**alvinseyidov/alvinseyidov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Python / Django developer with experience building backend systems and APIs.
+Currently focusing on **secure web application design** and **application security fundamentals**.
 
-Here are some ideas to get you started:
+### 🔐 Security Focus
+- OWASP Top 10 (web vulnerabilities & prevention)
+- Authentication & authorization (JWT, sessions, MFA concepts)
+- Cryptography basics (hashing vs encryption)
+- Network security fundamentals (TCP/IP, DNS, traffic analysis)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+- Python, Django, Django REST Framework
+- PostgreSQL, Redis
+- JWT, OAuth concepts
+- Linux, networking fundamentals
+
+### 📚 Learning Approach
+- Writing security articles and notes
+- Hands-on labs (PortSwigger Academy)
+- Building small security-focused Python & Django projects
+
+### 📌 Current Goal
+Deepen application security skills while continuing to build secure backend systems.
