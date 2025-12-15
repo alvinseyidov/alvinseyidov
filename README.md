@@ -23,6 +23,6 @@ Currently focusing on **secure web application design** and **application securi
 ### 📌 Current Goal
 Deepen application security skills while continuing to build secure backend systems.
 
-🌐 You Can Find Me Here
+### 🌐 You Can Find Me Here
 - LinkedIn: https://www.linkedin.com/in/alvinseyidov/
 - Dev.to: https://dev.to/alvinseyidov
